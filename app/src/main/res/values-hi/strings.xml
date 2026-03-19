@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MyGovtLink</string>
+    <string name="select_language">Select Language / भाषा चुनें</string>
+    <string name="english">English</string>
+    <string name="hindi">हिंदी</string>
+    <string name="welcome">MyGovtLink में आपका स्वागत है</string>
+    <string name="login_title">सुरक्षित पहुंच</string>
+    <string name="login_subtitle">अपने फोन नंबर का उपयोग करके लॉगिन करें</string>
+    <string name="phone_hint">10-अंकीय फोन नंबर</string>
+    <string name="send_otp">ओटीपी भेजें</string>
+    <string name="otp_hint">6-अंकीय ओटीपी दर्ज करें</string>
+    <string name="verify_login">सत्यापित करें और लॉगिन करें</string>
+    <string name="terms">लॉगिन करके, आप हमारे नियमों और शर्तों से सहमत होते हैं</string>
+    <string name="dashboard_title">MyGovtLink पोर्टल</string>
+    <string name="welcome_back">वापसी पर स्वागत है,</string>
+    <string name="track_complaints">मेरी शिकायतों को ट्रैक करें</string>
+    <string name="popular_services">लोकप्रिय सेवाएं</string>
+    <string name="register_complaint">शिकायत दर्ज करें</string>
+    <string name="department">विभाग</string>
+    <string name="authority">प्राधिकरण चुनें (पद)</string>
+    <string name="location">वर्तमान स्थान</string>
+    <string name="description">समस्या का विवरण</string>
+    <string name="submit">शिकायत दर्ज करें</string>
+    <string name="capture_photo">फोटो लें / गैलरी</string>
+    <string name="refresh_gps">GPS अपडेट करें</string>
+</resources>
